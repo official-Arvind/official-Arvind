@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" fill="none">
+  <defs>
+    <pattern id="gridL" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#000000" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glowL" cx="18%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.12"/>
+      <stop offset="60%" stop-color="#EA580C" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#FAFAFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="250" rx="14" fill="#FAFAFA"/>
+  <rect width="1200" height="250" rx="14" fill="url(#gridL)"/>
+  <rect width="1200" height="250" rx="14" fill="url(#glowL)"/>
+  <rect x="1" y="1" width="1198" height="248" rx="13" stroke="#000000" stroke-opacity="0.1" stroke-width="1.2"/>
+  <rect x="44" y="42" width="44" height="3" rx="1.5" fill="#EA580C"/>
+
+  <text x="44" y="96" fill="#09090B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.2">Arvind Ji</text>
+  <text x="276" y="92" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="500">@official-Arvind</text>
+
+  <text x="44" y="134" fill="#52525B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Android Internals · Xposed &amp; LSPosed · Kernel Tuning · MCP Servers · Native Tooling</text>
+
+  <rect x="44" y="160" width="468" height="34" rx="6" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.1"/>
+  <circle cx="62" cy="177" r="4" fill="#EA580C"/>
+  <text x="76" y="182" fill="#18181B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">"If your phone isn't rooted, you don't own it."</text>
+
+  <g transform="translate(860, 48)">
+    <rect width="296" height="154" rx="10" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.1"/>
+    <text x="20" y="30" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.2">SYSTEM PROFILE</text>
+    <line x1="20" y1="42" x2="276" y2="42" stroke="#000000" stroke-opacity="0.08"/>
+    <text x="20" y="68" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">org</text>
+    <text x="108" y="68" fill="#09090B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">@Jigar-Corp</text>
+    <text x="20" y="94" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">region</text>
+    <text x="108" y="94" fill="#09090B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">India</text>
+    <text x="20" y="120" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">web</text>
+    <text x="108" y="120" fill="#EA580C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">official-arvind.github.io</text>
+    <text x="20" y="142" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">focus: root · xposed · kernel · mcp</text>
+  </g>
+</svg>
